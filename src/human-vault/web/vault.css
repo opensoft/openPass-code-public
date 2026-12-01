@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+:root { color-scheme: light; font-family: system-ui, sans-serif; color: #1b2d2c; background: #f3f7f4; }
+body { margin: 0; }
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem; padding: 1rem max(1rem, calc((100vw - 74rem) / 2)); background: #183e3a; color: #f8fffb; }
+header strong { font-size: 1.2rem; }
+header span { margin-left: .9rem; color: #cdf0dc; }
+nav, .actions { display: flex; gap: .6rem; flex-wrap: wrap; }
+main { max-width: 74rem; padding: 1.25rem; margin: 0 auto; }
+h1, h2 { margin: 0 0 .5rem; line-height: 1.25; overflow-wrap: anywhere; }
+p { line-height: 1.55; }
+#status { display: block; margin: 0; }
+#status:not(:empty) { padding: .7rem .9rem; margin-bottom: 1rem; border-radius: .4rem; background: #dfede8; }
+input, button, .primary { font: inherit; }
+button, .primary { padding: .5rem .85rem; background: #fff; color: #22413d; border: 1px solid #8ca6a0; border-radius: .4rem; cursor: pointer; }
+.primary { display: inline-block; background: #18574d; color: #fff; text-decoration: none; border-color: #18574d; }
+button:hover { background: #e7f0eb; }
+.primary:hover { background: #15453e; }
+:focus-visible { outline: 3px solid #008077; outline-offset: 3px; }
+label { display: grid; gap: .35rem; margin-bottom: .8rem; font-weight: 500; }
+input { min-width: 0; width: 100%; padding: .6rem; border: 1px solid #899e98; border-radius: .4rem; color: inherit; background: #fff; }
+#sign-in, #locked { margin: min(12vh, 5rem) auto; max-width: 31rem; padding: 1.75rem; background: #fff; border: 1px solid #cddbd6; border-radius: .8rem; }
+#sign-in a { margin-top: .75rem; }
+.vault-heading { display: flex; justify-content: space-between; align-items: center; margin: 0 0 1rem; }
+.workspace { display: grid; grid-template-columns: minmax(13rem, .72fr) minmax(0, 1.65fr); gap: 1rem; }
+aside, #content { padding: 1rem; border-radius: .7rem; border: 1px solid #cddbd6; background: #fff; }
+ul { padding: 0; list-style: none; display: grid; gap: .5rem; }
+li button { text-align: left; max-width: 100%; overflow-wrap: anywhere; }
+li button[aria-current] { background: #ddecdf; border-color: #357267; }
+#items button { width: 100%; }
+#history li { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; }
+dt { font-weight: 600; margin-top: .85rem; }
+dd { margin: .3rem 0 .8rem; overflow-wrap: anywhere; }
+#password { display: block; padding: .6rem 0; font: 1rem ui-monospace, monospace; white-space: pre-wrap; }
+@media (max-width: 38rem) { .workspace { grid-template-columns: 1fr; } }

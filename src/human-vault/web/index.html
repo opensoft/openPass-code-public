@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal vault · openPass</title>
+  <link rel="stylesheet" href="/assets/vault.css">
+  <script type="module" src="/assets/vault.mjs"></script>
+</head>
+<body>
+  <header><div><strong>openPass</strong><span>Personal vault</span></div>
+    <nav id="session-actions" aria-label="Session" hidden>
+      <button id="lock" type="button">Lock vault</button>
+      <button id="sign-out" type="button">Sign out</button>
+    </nav>
+  </header>
+  <main>
+    <output id="status" aria-live="polite"></output>
+    <section id="sign-in" hidden><h1>Open your vault</h1><a class="primary" href="/auth/login">Sign in</a></section>
+    <section id="locked" hidden>
+      <h1 id="unlock-heading">Unlock your vault</h1>
+      <p id="unlock-help"></p>
+      <form id="unlock-form">
+        <label>Vault passphrase<input id="passphrase" type="password" maxlength="256" autocomplete="off" required></label>
+        <label id="confirmation-label" hidden>Repeat passphrase<input id="confirmation" type="password" maxlength="256" autocomplete="off"></label>
+        <button class="primary" id="unlock" type="submit">Unlock</button>
+      </form>
+    </section>
+    <section id="unlocked" hidden>
+      <div class="vault-heading"><h1>Logins</h1><button class="primary" id="add" type="button">New login</button></div>
+      <div class="workspace">
+        <aside aria-label="Logins">
+          <label>Search logins<input id="search" type="search" autocomplete="off"></label>
+          <ul id="items"></ul>
+        </aside>
+        <div id="content">
+          <section id="detail" aria-labelledby="item-title" hidden>
+            <h2 id="item-title">Login</h2>
+            <p id="item-status"></p>
+            <dl id="metadata"><dt>Username</dt><dd id="item-username"></dd><dt>Website</dt><dd id="item-website"></dd>
+              <dt>Password</dt><dd><button id="show" type="button">Show password</button><output id="password" hidden></output></dd></dl>
+            <div class="actions">
+              <button id="edit" type="button">Edit</button><button id="remove" type="button">Move to trash</button>
+              <button id="history-button" type="button">Version history</button>
+            </div>
+            <ul id="history" aria-label="Versions" hidden></ul>
+          </section>
+          <form id="item-form" hidden>
+            <h2 id="editor-title">New login</h2>
+            <label>Title<input id="title" maxlength="120" required></label>
+            <label>Username<input id="username" maxlength="240" autocomplete="off"></label>
+            <label>Website<input id="website" maxlength="500" autocomplete="off"></label>
+            <label>Password<input id="new-password" type="password" maxlength="400" autocomplete="new-password"></label>
+            <div class="actions"><button class="primary" type="submit">Save login</button><button id="cancel" type="button">Cancel</button></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
