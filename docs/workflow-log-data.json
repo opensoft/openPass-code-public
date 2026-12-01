@@ -1,0 +1,731 @@
+{
+  "schemaVersion": 1,
+  "inventoryDate": "2026-12-01",
+  "coverage": {
+    "assembly": {
+      "runs": 9,
+      "logsAvailable": 9
+    },
+    "spec": {
+      "runs": 1,
+      "logsAvailable": 1
+    },
+    "code": {
+      "runs": 34,
+      "logsAvailable": 32
+    }
+  },
+  "runs": [
+    {
+      "leg": "assembly",
+      "sequence": 1,
+      "workflow": "assembly-validation",
+      "trigger": "pull-request",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "assembly-manifest-passed",
+        "assembly-pins-passed"
+      ]
+    },
+    {
+      "leg": "assembly",
+      "sequence": 2,
+      "workflow": "assembly-validation",
+      "trigger": "manual",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "assembly-manifest-passed",
+        "assembly-pins-passed"
+      ]
+    },
+    {
+      "leg": "assembly",
+      "sequence": 3,
+      "workflow": "assembly-validation",
+      "trigger": "pull-request",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "assembly-manifest-passed",
+        "assembly-pins-passed"
+      ]
+    },
+    {
+      "leg": "assembly",
+      "sequence": 4,
+      "workflow": "assembly-validation",
+      "trigger": "manual",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "assembly-manifest-passed",
+        "assembly-pins-passed"
+      ]
+    },
+    {
+      "leg": "assembly",
+      "sequence": 5,
+      "workflow": "assembly-validation",
+      "trigger": "pull-request",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "assembly-manifest-passed",
+        "assembly-pins-passed"
+      ]
+    },
+    {
+      "leg": "assembly",
+      "sequence": 6,
+      "workflow": "assembly-validation",
+      "trigger": "pull-request",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "assembly-manifest-passed",
+        "assembly-pins-passed"
+      ]
+    },
+    {
+      "leg": "assembly",
+      "sequence": 7,
+      "workflow": "assembly-validation",
+      "trigger": "pull-request",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "assembly-manifest-passed",
+        "assembly-pins-passed"
+      ]
+    },
+    {
+      "leg": "assembly",
+      "sequence": 8,
+      "workflow": "assembly-validation",
+      "trigger": "pull-request",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "assembly-manifest-passed",
+        "assembly-pins-passed"
+      ]
+    },
+    {
+      "leg": "assembly",
+      "sequence": 9,
+      "workflow": "assembly-validation",
+      "trigger": "pull-request",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "assembly-manifest-passed",
+        "assembly-pins-passed"
+      ]
+    },
+    {
+      "leg": "spec",
+      "sequence": 1,
+      "workflow": "openspec-validation",
+      "trigger": "pull-request",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "openspec-validation-result"
+      ]
+    },
+    {
+      "leg": "code",
+      "sequence": 1,
+      "workflow": "code-tests",
+      "trigger": "pull-request",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "synthetic-broker-passed"
+      ],
+      "testCounts": {
+        "tests": 59,
+        "pass": 59,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "leg": "code",
+      "sequence": 2,
+      "workflow": "code-tests",
+      "trigger": "push",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "synthetic-broker-passed"
+      ],
+      "testCounts": {
+        "tests": 59,
+        "pass": 59,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "leg": "code",
+      "sequence": 3,
+      "workflow": "code-tests",
+      "trigger": "pull-request",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "synthetic-broker-passed"
+      ],
+      "testCounts": {
+        "tests": 59,
+        "pass": 59,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "leg": "code",
+      "sequence": 4,
+      "workflow": "code-tests",
+      "trigger": "push",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "synthetic-broker-passed"
+      ],
+      "testCounts": {
+        "tests": 59,
+        "pass": 59,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "leg": "code",
+      "sequence": 5,
+      "workflow": "qa-approval-rehearsal",
+      "trigger": "manual",
+      "status": "completed",
+      "result": "skipped",
+      "logAvailable": false
+    },
+    {
+      "leg": "code",
+      "sequence": 6,
+      "workflow": "code-tests",
+      "trigger": "pull-request",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "synthetic-broker-passed"
+      ],
+      "testCounts": {
+        "tests": 59,
+        "pass": 59,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "leg": "code",
+      "sequence": 7,
+      "workflow": "code-tests",
+      "trigger": "push",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "synthetic-broker-passed"
+      ],
+      "testCounts": {
+        "tests": 59,
+        "pass": 59,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "leg": "code",
+      "sequence": 8,
+      "workflow": "qa-approval-rehearsal",
+      "trigger": "manual",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true
+    },
+    {
+      "leg": "code",
+      "sequence": 9,
+      "workflow": "code-tests",
+      "trigger": "pull-request",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "synthetic-broker-passed"
+      ],
+      "testCounts": {
+        "tests": 64,
+        "pass": 64,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "leg": "code",
+      "sequence": 10,
+      "workflow": "code-tests",
+      "trigger": "push",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "synthetic-broker-passed"
+      ],
+      "testCounts": {
+        "tests": 64,
+        "pass": 64,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "leg": "code",
+      "sequence": 11,
+      "workflow": "qa",
+      "trigger": "manual",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true
+    },
+    {
+      "leg": "code",
+      "sequence": 12,
+      "workflow": "qa",
+      "trigger": "manual",
+      "status": "completed",
+      "result": "failure",
+      "logAvailable": true
+    },
+    {
+      "leg": "code",
+      "sequence": 13,
+      "workflow": "code-tests",
+      "trigger": "pull-request",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "synthetic-broker-passed"
+      ],
+      "testCounts": {
+        "tests": 64,
+        "pass": 64,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "leg": "code",
+      "sequence": 14,
+      "workflow": "code-tests",
+      "trigger": "push",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "synthetic-broker-passed"
+      ],
+      "testCounts": {
+        "tests": 64,
+        "pass": 64,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "leg": "code",
+      "sequence": 15,
+      "workflow": "qa",
+      "trigger": "manual",
+      "status": "completed",
+      "result": "cancelled",
+      "logAvailable": false
+    },
+    {
+      "leg": "code",
+      "sequence": 16,
+      "workflow": "qa",
+      "trigger": "manual",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true
+    },
+    {
+      "leg": "code",
+      "sequence": 17,
+      "workflow": "qa",
+      "trigger": "manual",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true
+    },
+    {
+      "leg": "code",
+      "sequence": 18,
+      "workflow": "code-tests",
+      "trigger": "pull-request",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "synthetic-broker-passed"
+      ],
+      "testCounts": {
+        "tests": 64,
+        "pass": 64,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "leg": "code",
+      "sequence": 19,
+      "workflow": "code-tests",
+      "trigger": "push",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "synthetic-broker-passed"
+      ],
+      "testCounts": {
+        "tests": 64,
+        "pass": 64,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "leg": "code",
+      "sequence": 20,
+      "workflow": "qa",
+      "trigger": "manual",
+      "status": "completed",
+      "result": "failure",
+      "logAvailable": true
+    },
+    {
+      "leg": "code",
+      "sequence": 21,
+      "workflow": "qa",
+      "trigger": "manual",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "acceptance": {
+        "exercise": "issuer-revocation",
+        "readyObserved": true,
+        "clientCompletionObserved": true,
+        "probeResults": [
+          {
+            "probe": "baseline",
+            "httpStatus": 200,
+            "count": 1
+          },
+          {
+            "probe": "issuer-revocation",
+            "httpStatus": 200,
+            "count": 55
+          },
+          {
+            "probe": "issuer-revocation",
+            "httpStatus": 403,
+            "count": 3
+          },
+          {
+            "probe": "wrong-audience",
+            "httpStatus": 401,
+            "count": 1
+          },
+          {
+            "probe": "wrong-request-proof",
+            "httpStatus": 403,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "leg": "code",
+      "sequence": 22,
+      "workflow": "qa",
+      "trigger": "manual",
+      "status": "completed",
+      "result": "failure",
+      "logAvailable": true
+    },
+    {
+      "leg": "code",
+      "sequence": 23,
+      "workflow": "qa",
+      "trigger": "manual",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "acceptance": {
+        "exercise": "feed-loss",
+        "readyObserved": true,
+        "clientCompletionObserved": true,
+        "probeResults": [
+          {
+            "probe": "baseline",
+            "httpStatus": 200,
+            "count": 1
+          },
+          {
+            "probe": "feed-loss",
+            "httpStatus": 200,
+            "count": 44
+          },
+          {
+            "probe": "feed-loss",
+            "httpStatus": 503,
+            "count": 3
+          },
+          {
+            "probe": "wrong-audience",
+            "httpStatus": 401,
+            "count": 1
+          },
+          {
+            "probe": "wrong-request-proof",
+            "httpStatus": 403,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "leg": "code",
+      "sequence": 24,
+      "workflow": "qa",
+      "trigger": "manual",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "acceptance": {
+        "exercise": "broker-local-revocation",
+        "readyObserved": true,
+        "clientCompletionObserved": true,
+        "probeResults": [
+          {
+            "probe": "baseline",
+            "httpStatus": 200,
+            "count": 1
+          },
+          {
+            "probe": "broker-local-revocation",
+            "httpStatus": 200,
+            "count": 70
+          },
+          {
+            "probe": "broker-local-revocation",
+            "httpStatus": 403,
+            "count": 3
+          },
+          {
+            "probe": "wrong-audience",
+            "httpStatus": 401,
+            "count": 1
+          },
+          {
+            "probe": "wrong-request-proof",
+            "httpStatus": 403,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "leg": "code",
+      "sequence": 25,
+      "workflow": "code-tests",
+      "trigger": "pull-request",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "synthetic-broker-passed"
+      ],
+      "testCounts": {
+        "tests": 64,
+        "pass": 64,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "leg": "code",
+      "sequence": 26,
+      "workflow": "code-tests",
+      "trigger": "push",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "synthetic-broker-passed"
+      ],
+      "testCounts": {
+        "tests": 64,
+        "pass": 64,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "leg": "code",
+      "sequence": 27,
+      "workflow": "code-tests",
+      "trigger": "pull-request",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "synthetic-broker-passed"
+      ],
+      "testCounts": {
+        "tests": 65,
+        "pass": 65,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "leg": "code",
+      "sequence": 28,
+      "workflow": "code-tests",
+      "trigger": "pull-request",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "synthetic-broker-passed"
+      ],
+      "testCounts": {
+        "tests": 65,
+        "pass": 65,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "leg": "code",
+      "sequence": 29,
+      "workflow": "code-tests",
+      "trigger": "pull-request",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "synthetic-broker-passed"
+      ],
+      "testCounts": {
+        "tests": 65,
+        "pass": 65,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "leg": "code",
+      "sequence": 30,
+      "workflow": "code-tests",
+      "trigger": "push",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "synthetic-broker-passed"
+      ],
+      "testCounts": {
+        "tests": 65,
+        "pass": 65,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "leg": "code",
+      "sequence": 31,
+      "workflow": "code-tests",
+      "trigger": "pull-request",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "synthetic-broker-passed"
+      ],
+      "testCounts": {
+        "tests": 66,
+        "pass": 66,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "leg": "code",
+      "sequence": 32,
+      "workflow": "code-tests",
+      "trigger": "pull-request",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true,
+      "logEvents": [
+        "synthetic-broker-passed"
+      ],
+      "testCounts": {
+        "tests": 66,
+        "pass": 66,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "leg": "code",
+      "sequence": 33,
+      "workflow": "analysis-diagnostic",
+      "trigger": "push",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true
+    },
+    {
+      "leg": "code",
+      "sequence": 34,
+      "workflow": "analysis-diagnostic",
+      "trigger": "push",
+      "status": "completed",
+      "result": "success",
+      "logAvailable": true
+    }
+  ]
+}

@@ -50,6 +50,15 @@ operator. See [broker configuration](docs/broker-configuration.md). Use this
 source release with development fixtures while recovery, device enrollment,
 and broader client acceptance are in progress.
 
+## Workflow log data
+
+The [workflow log data](docs/workflow-log-data.json) records run outcomes,
+selected test counts, and observed QA probe results. Each leg has its own
+run sequence. The `logAvailable` field records whether a run had readable
+logs at the time of export. The three attended QA cases report probe counts
+by HTTP status.
+
+
 ## License
 
 Apache License 2.0. See [LICENSE](LICENSE). Dependencies are installed
